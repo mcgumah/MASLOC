@@ -7,6 +7,8 @@ import AboutPage from "./pages/AboutPage";
 import ProgramsPage from "./pages/ProgramsPage";
 import MediaPage from "./pages/MediaPage";
 import ContactPage from "./pages/ContactPage";
+import CreditPage from "./pages/CreditPage";
+import NEIPTVPage from "./pages/NEIPTVPage";
 
 function App() {
   return (
@@ -20,6 +22,8 @@ function App() {
             <Route path="/programs" element={<ProgramsPage />} />
             <Route path="/media" element={<MediaPage />} />
             <Route path="/contact" element={<ContactPage />} />
+            <Route path="/neip-tv" element={<NEIPTVPage />} />
+            <Route path="/credits" element={<CreditPage />} />
           </Routes>
         </main>
         <Footer />

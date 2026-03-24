@@ -64,6 +64,8 @@ export default function Header() {
     { path: "/about", label: "About" },
     { path: "/programs", label: "Our Programs" },
     { path: "/media", label: "Media" },
+    { path: "/neip-tv", label: "NEIP TV" },
+    { path: "/credits", label: "Credits" },
     { path: "/contact", label: "Contact" }
   ];
 
